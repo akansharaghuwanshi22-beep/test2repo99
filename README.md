@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 **`.gitattributes`** file you can drop into the root of your Node.js / Express project to normalize line endings and avoid those LF/CRLF warnings:
 
 ```gitattributes
@@ -46,3 +47,11 @@
 👉 This is especially helpful when using **ESLint / Prettier**, since they often enforce `LF` and otherwise throw line-ending errors.
 
 Do you also want me to give you a **matching Prettier + ESLint config** snippet to ensure your editor auto-fixes line endings to LF too?
+=======
+this is readme file
+
+---
+
+**`.gitattributes`** file you can drop into the root of your Node.js / Express project to normalize line endings and avoid those LF/CRLF warnings:
+...
+>>>>>>> ca6e9a9
